@@ -1,0 +1,259 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta l’offerta formativa interna, verifica date e disponibilità e gestisci iscrizioni e partecipanti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Catalogo dei corsi in programma con docente, date e posti residui.",
+      "metrics": [
+        {
+          "label": "Corsi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "6"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "Competenze digitali",
+          "Vela Neri",
+          "13/06/2026",
+          "4"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi",
+          "Nubi Sera",
+          "15/06/2026",
+          "8"
+        ],
+        [
+          "Organizzare il lavoro",
+          "Organizzazione",
+          "Lumo Riva",
+          "16/06/2026",
+          "3"
+        ],
+        [
+          "Dati e grafici essenziali",
+          "Competenze digitali",
+          "Vela Neri",
+          "18/06/2026",
+          "7"
+        ],
+        [
+          "Comunicare in riunione",
+          "Comunicazione",
+          "Nubi Sera",
+          "19/06/2026",
+          "5"
+        ],
+        [
+          "Archiviazione operativa",
+          "Organizzazione",
+          "Lumo Riva",
+          "22/06/2026",
+          "2"
+        ],
+        [
+          "Gestione delle richieste",
+          "Servizi",
+          "Vela Neri",
+          "24/06/2026",
+          "7"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni",
+      "description": "Elenco delle richieste di partecipazione e del relativo stato.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Partecipante",
+        "Data richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Ari Lumo",
+          "02/06/2026",
+          "Confermata"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "Bela Vela",
+          "03/06/2026",
+          "In attesa"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Ciro Nubi",
+          "03/06/2026",
+          "Confermata"
+        ],
+        [
+          "Organizzare il lavoro",
+          "Dara Lumo",
+          "04/06/2026",
+          "Confermata"
+        ],
+        [
+          "Dati e grafici essenziali",
+          "Eli Vela",
+          "05/06/2026",
+          "In attesa"
+        ],
+        [
+          "Comunicare in riunione",
+          "Fio Nubi",
+          "05/06/2026",
+          "Confermata"
+        ],
+        [
+          "Archiviazione operativa",
+          "Gio Lumo",
+          "06/06/2026",
+          "Annullata"
+        ],
+        [
+          "Gestione delle richieste",
+          "Ira Vela",
+          "07/06/2026",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Partecipante",
+        "Data richiesta",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aule-e-sessioni",
+      "title": "Aule e sessioni",
+      "description": "Consulta sede, fascia oraria e capienza delle sessioni calendarizzate.",
+      "metrics": [
+        {
+          "label": "Sessioni pianificate",
+          "value": "8"
+        },
+        {
+          "label": "Aule utilizzate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Data",
+        "Orario",
+        "Aula",
+        "Capienza"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "12/06/2026",
+          "09:00–11:00",
+          "Sala Loto",
+          "14"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "13/06/2026",
+          "09:00–12:00",
+          "Sala Vela",
+          "12"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "15/06/2026",
+          "10:00–12:00",
+          "Sala Nubi",
+          "16"
+        ],
+        [
+          "Organizzare il lavoro",
+          "16/06/2026",
+          "09:30–11:30",
+          "Sala Loto",
+          "14"
+        ],
+        [
+          "Dati e grafici essenziali",
+          "18/06/2026",
+          "09:00–12:00",
+          "Sala Vela",
+          "12"
+        ],
+        [
+          "Comunicare in riunione",
+          "19/06/2026",
+          "10:00–12:00",
+          "Sala Seta",
+          "10"
+        ],
+        [
+          "Archiviazione operativa",
+          "22/06/2026",
+          "09:00–11:00",
+          "Sala Nubi",
+          "16"
+        ],
+        [
+          "Gestione delle richieste",
+          "24/06/2026",
+          "09:30–11:30",
+          "Sala Seta",
+          "10"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Data",
+        "Orario",
+        "Aula",
+        "Capienza"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
